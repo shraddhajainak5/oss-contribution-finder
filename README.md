@@ -60,8 +60,6 @@ Python, GitHub API (PyGithub), Sentence-Transformers, PostgreSQL, FastAPI
 
 - Repos discovered: 50+ (dynamically, via GitHub Search API)
 - Issues crawled: ~100+ per run
-- PRs submitted: _TBD_
-- PRs merged: _TBD_
 
 ## Design notes / lessons learned
 
