@@ -1,0 +1,7 @@
+PyGithub
+sentence-transformers
+numpy
+python-dotenv
+psycopg2-binary
+fastapi
+uvicorn
